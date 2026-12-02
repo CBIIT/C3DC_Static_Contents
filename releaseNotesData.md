@@ -52,6 +52,7 @@ With this release, we have enhanced the Explore Dashboard, made improvements to 
 | latestUpdate | true |
 | latestUpdateOrder | 1 |
 | slug | New datasets, imaging data links, and a consolidated Participant table |
+| releaseType | app & data |
 
 
 # C3DC Release 10 (version 2.0.1)
@@ -82,6 +83,7 @@ This release introduces multiple new datasets, as well as updates to existing da
 | version | v2.0.1 |
 | releaseNumber | 10 |
 | slug | Four new datasets and updates to six existing studies |
+| releaseType | data only |
 
 
 # C3DC Release 9 (version 2.0.0)
@@ -135,6 +137,7 @@ With this release, we have expanded the ability to search our CCDI datasets by b
 | version | v2.0.0 |
 | releaseNumber | 9 |
 | slug | Unified participant and file exploration with an enhanced Cohort Analyzer |
+| releaseType | app & data |
 
 
 # C3DC Release 8 (version 1.8.0)
@@ -198,6 +201,7 @@ This release introduces key enhancements to the C3DC application, improving data
 | version | v1.8.0 |
 | releaseNumber | 8 |
 | slug | Expanded datasets, customizable tables, and survival analysis |
+| releaseType | app & data |
 
 
 # C3DC Release 7 (version 1.7.0)
@@ -256,6 +260,7 @@ This release introduces key enhancements to the C3DC application, improving data
 | version | v1.7.0 |
 | releaseNumber | 7 |
 | slug | New datasets, downloadable visualizations, and enhanced cohort comparisons |
+| releaseType | app & data |
 
 
 # C3DC Release 6 (version 1.6.0)
@@ -310,6 +315,7 @@ The C3DC Data Model can now be interactively browsed within the newly released C
 | version | v1.6.0 |
 | releaseNumber | 6 |
 | slug | Expanded study data, participant mapping, and an interactive Data Model Navigator |
+| releaseType | app & data |
 
 
 # C3DC Release 5 (version 1.4.0)
@@ -383,6 +389,7 @@ For additional support or questions, contact the Childhood Cancer Data Initiativ
 | version | v1.4.0 |
 | releaseNumber | 5 |
 | slug | New TARGET datasets, genetic analysis properties, and the Cohort Analyzer |
+| releaseType | app & data |
 
 
 # C3DC Release 4
@@ -428,6 +435,7 @@ Users requiring any additional support of with any questions about the C3DC can 
 | id | c3dc_release_11072024 |
 | releaseNumber | 4 |
 | slug | New datasets, treatment filters, and the Cohort Selector |
+| releaseType | app & data |
 
 
 # C3DC Release 3
@@ -519,6 +527,7 @@ The About Page describes CCDI and C3DC and includes a drop-down option to downlo
 | id | c3dc_release_07312024 |
 | releaseNumber | 3 |
 | slug | Expanded datasets, study detail pages, and new research resources |
+| releaseType | app & data |
 
 
 # C3DC Release 2
@@ -578,6 +587,7 @@ Describes CCDI, C3DC, and various resources useful to C3DC users. The About page
 | id | c3dc_release_04282024 |
 | releaseNumber | 2 |
 | slug | Harmonized data from 11 studies with interactive exploration |
+| releaseType | app & data |
 
 
 # C3DC Release 1 (version 1.0)
@@ -627,3 +637,4 @@ Describes CCDI, C3DC, and various resources useful to C3DC users. The About page
 | version | v1.0 |
 | releaseNumber | 1 |
 | slug | Introducing C3DC with harmonized childhood cancer data and interactive discovery |
+| releaseType | app & data |
