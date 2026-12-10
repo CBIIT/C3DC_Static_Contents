@@ -4,7 +4,7 @@
 
 The C3DC Explore Dashboard in an open-access application which helps researchers find and use deidentified, participant-level clinical data from childhood cancer studies. These data have been harmonized to standard common data elements (CDEs) to facilitate efficient and effective data integration and analysis of participant data across studies. In the C3DC Explore Dashboard users can filter the harmonized data using facets based on properties and values defined in the [C3DC Data Model](https://github.com/CBIIT/c3dc-model). Upon interaction with these filters (Figure 1A), users can review clinical information through visual summaries (Figure 1B) and browse the row-level data in tabs organized by studies and participants as well as diagnosis, treatment, treatment response, survival data, and genetic analysis (Figure 1C) to determine which data sets are applicable to their research questions. Users can then download tabular metadata in the format of CSV or JSON (Figure 1D) or add files to the cart to create a data manifest. Users can also build and manage synthetic cohorts, which can be compared in the C3DC Cohort Analyzer.
 
-![C3DC Explore Dashboard features labeled A through D](src/assets/explore/Figure1.webp)
+![C3DC Explore Dashboard features labeled A through D](https://raw.githubusercontent.com/CBIIT/C3DC_Assets/main/Image/UserGuide/Figure1.webp)
 
 **Figure 1:** C3DC Explore Dashboard Features
 
@@ -21,7 +21,7 @@ The CCDI Hub Explore Dashboard provides row-level metadata for CCDI study partic
 
 - Available facets to filter are displayed in the left panel (Figure 2A). On the **Explore Participants** page, faceted filtering may be done by uploading a list of participant IDs (in “DEMOGRAPHICS” Figure 2B), text searches (“DIAGNOSIS,” “DIAGNOSIS ANATOMIC SITE” Figure 2C), numerical sliders for age properties (e.g. “AGE AT DIAGNOSIS”, Figure 2D), or checkbox selections for the remaining properties. You can apply multiple filtering criteria at the same time in a search. You can view and clear your current selection(s) in the query summary above the visualization widgets (Figure 2E).
 
-  ![C3DC Explore Participants facets and query controls labeled A through E](src/assets/explore/Figure2.webp)
+  ![C3DC Explore Participants facets and query controls labeled A through E](https://raw.githubusercontent.com/CBIIT/C3DC_Assets/main/Image/UserGuide/Figure2.webp)
 
   **Figure 2:** Full facet list in C3DC Explore Participants page with highlights of various facet types and query display/clear function
 
@@ -32,25 +32,25 @@ The CCDI Hub Explore Dashboard provides row-level metadata for CCDI study partic
   3. “Genetic Analysis”: Analysis ID, Gene Symbol(s) of implicated genes, and reported status and significance are part of the genetic analysis summary.
   4. “Samples”: Samples available from participants within the Explore Dashboard. Samples belong to a participant and can be associated with one or more files.
 
-  ![C3DC Explore Participants visualizations and results tables](src/assets/explore/Figure3.webp)
+  ![C3DC Explore Participants visualizations and results tables](https://raw.githubusercontent.com/CBIIT/C3DC_Assets/main/Image/UserGuide/Figure3.webp)
 
   **Figure 3:** C3DC Explore Participants visualizations and results tables
 
 - Visible columns in each table can be customized by clicking the “View columns” button in the upper righthand corner of the table and selecting or deselecting available columns (Figure 4). Note that some fields cannot be unselected and will always be displayed.
 
-  ![Displayed Columns menu in a C3DC results table](src/assets/explore/Figure4.webp)
+  ![Displayed Columns menu in a C3DC results table](https://raw.githubusercontent.com/CBIIT/C3DC_Assets/main/Image/UserGuide/Figure4.webp)
 
   **Figure 4:** Interface for selecting and deselecting columns in table and downloads
 
 - Users can download the contents of the Participants, Studies, Genetic Analyses, and Samples tables by selecting the "Download Data" button under the table tab headers (Figure 5). Users can download filtered data in CSV with high-level metadata or JSON format with comprehensive clinical metadata (including CPI synonyms).
 
-  ![Download Data menu showing CSV and JSON formats](src/assets/explore/Figure5.webp)
+  ![Download Data menu showing CSV and JSON formats](https://raw.githubusercontent.com/CBIIT/C3DC_Assets/main/Image/UserGuide/Figure5.webp)
 
   **Figure 5:** Download Data buttons feature two different download formats, CSV or JSON
 
 - Users can show, hide, and copy the URL used to construct your filtered view using the toggle (Show/Hide Query URL) and copy buttons above the visualization widgets (Figure 6).
 
-  ![Toggle, clear query, and copy query URL controls](src/assets/explore/Figure6.webp)
+  ![Toggle, clear query, and copy query URL controls](https://raw.githubusercontent.com/CBIIT/C3DC_Assets/main/Image/UserGuide/Figure6.webp)
 
   **Figure 6:** Toggle button, clear and copy query URL features
 
@@ -76,13 +76,13 @@ From the CCDI Explore Dashboard, users can download all open metadata for each s
 4. Click the “Download study manifest” icon in the “Manifest” column to download the metadata for this study.
 5. Open the resulting file on your local machine to browse the resulting metadata tables.
 
-![Study manifest download icon for the Molecular Characterization Initiative](src/assets/explore/Figure7.webp)
+![Study manifest download icon for the Molecular Characterization Initiative](https://raw.githubusercontent.com/CBIIT/C3DC_Assets/main/Image/UserGuide/Figure7.webp)
 
 **Figure 7:** Download metadata manifest for a given study
 
 The full study manifest can also be downloaded from the associated Study Details page accessible from the Studies list in the application menu. Links to the CCDI cBioPortal Cancer Data Explorer are also available from this page for studies with related data available through the CCDI cBioPortal.
 
-![C3DC Studies listing and Molecular Characterization Initiative Study Details page](src/assets/explore/Figure8.webp)
+![C3DC Studies listing and Molecular Characterization Initiative Study Details page](https://raw.githubusercontent.com/CBIIT/C3DC_Assets/main/Image/UserGuide/Figure8.webp)
 
 **Figure 8:** Studies listing and Study Details page
 
@@ -99,13 +99,13 @@ In addition to the study-specific downloads, users can also export each row-leve
 2. After selecting desired rows, add files for that element to the My Files shopping cart by clicking either the “ADD ALL FILTERED FILES” or “ADD SELECTED FILES” button. Note that selection of items in each tab depends on the specific content of that tab. For example, selecting an item in the “Participants” tab means every file associated with a participant will be added to the My Files shopping cart, whereas selecting an item in the “Files” tab will add that single selected file to the cart.
 3. To navigate to the shopping cart, select “MY FILES” or the shopping cart icon on the menu bar (Figure 9).
 
-   ![C3DC menu bar with the My Files shopping cart highlighted](src/assets/explore/Figure9.webp)
+   ![C3DC menu bar with the My Files shopping cart highlighted](https://raw.githubusercontent.com/CBIIT/C3DC_Assets/main/Image/UserGuide/Figure9.webp)
 
    **Figure 9:** CCDI Hub menu bar with box highlighting the My Files shopping cart
 
 4. The shopping cart feature enables users to select and manage files. It’s a simple way to keep track of data and files during a session. Selecting the “DOWNLOAD MANIFEST” button from the “AVAILABLE EXPORT OPTIONS” dropdown menu (Figure 10) will produce a comma-separated values (CSV) file manifest of the items within the cart.
 
-   ![My Files page with the Available Export Options menu open](src/assets/explore/Figure10.webp)
+   ![My Files page with the Available Export Options menu open](https://raw.githubusercontent.com/CBIIT/C3DC_Assets/main/Image/UserGuide/Figure10.webp)
 
    **Figure 10:** The Explore Dashboard Cart page with red box highlighting the “Available Export Options” button
 
@@ -122,7 +122,7 @@ Note that the Cart has a maximum capacity of 200,000 files, which may limit the 
 
 The Cohort Selector enables users to create a cohort with a size of up to 4,000 participants and to manage up to 20 cohorts. This feature offers flexibility to researchers, allowing them to create cohort groups according to their specific requirements.
 
-![Cohort selection controls above the Explore Participants table](src/assets/explore/Figure11.webp)
+![Cohort selection controls above the Explore Participants table](https://raw.githubusercontent.com/CBIIT/C3DC_Assets/main/Image/UserGuide/Figure11.webp)
 
 **Figure 11:** Cohort Selection features visible on the Explore Participants page > Participants table
 
@@ -142,7 +142,7 @@ Users can do the following:
       - Metadata JSON: a JSON file containing all metadata information for the participants in the selected cohort, including CPI synonyms
   - **View Cohort Analyzer:** Navigate to the Cohort Analyzer from the cohort list.
 
-![View of All Cohorts dialog showing two cohorts](src/assets/explore/Figure12.webp)
+![View of All Cohorts dialog showing two cohorts](https://raw.githubusercontent.com/CBIIT/C3DC_Assets/main/Image/UserGuide/Figure12.webp)
 
 **Figure 12:** View All Cohorts popup allows users to manage up to 20 cohorts
 
@@ -155,7 +155,7 @@ Users can do the following:
 
 The Cohort Analyzer offers a powerful method to explore how various clinical attributes overlap and differ across multiple groups. The Cohort Analyzer is designed to compare up to three cohorts and visualize their intersections through an interactive Venn diagram, corresponding histograms, survival analysis visualizations, and a data table. This feature leverages cohorts created on the Explore Participants page, enabling users to analyze key relationships and distinctions based between datasets effectively. By visualizing the shared and unique data points using a Venn diagram, users can identify common patterns or variations in key clinical variables such as diagnosis, treatment, and participant characteristics.
 
-![C3DC Cohort Analyzer landing page with three example cohorts](src/assets/explore/Figure13.webp)
+![C3DC Cohort Analyzer landing page with three example cohorts](https://raw.githubusercontent.com/CBIIT/C3DC_Assets/main/Image/UserGuide/Figure13.webp)
 
 **Figure 13:** C3DC Cohort Analyzer landing page
 
@@ -182,7 +182,7 @@ To start using the Cohort Analyzer, users will first need to select the cohorts 
 
 Select the first cohort by clicking the checkbox in the Cohort Selector sidebar. The Venn diagram and table update to display cohort information based on the selected radio button (Participant ID, Diagnosis, or Treatment). By default, histograms for Sex at Birth, Race, and Treatment Outcome, as well as a Kaplan–Meier survival plot with accompanying risk table, are displayed. Users can also click the Add Chart to show an additional histogram for Treatment Type. The corresponding Table View shows the list of participants in the selected Cohort.
 
-![Cohort Analyzer summary and table views with one cohort selected](src/assets/explore/Figure14.webp)
+![Cohort Analyzer summary and table views with one cohort selected](https://raw.githubusercontent.com/CBIIT/C3DC_Assets/main/Image/UserGuide/Figure14.webp)
 
 **Figure 14:** One Cohort Selected
 
@@ -190,7 +190,7 @@ Select another cohort in the Cohort Selector to see the results update. This tim
 
 Note that the number in parentheses by the cohort's name in the Venn diagram represents the count of unique records for that radio button selection. The number inside the Venn diagram sections are the count of unique values for that radio button selection. Finally, the count next to a cohort in the Cohort Selection side bar indicates the total participants in the cohort.
 
-![Cohort Analyzer with two cohorts selected](src/assets/explore/Figure15.webp)
+![Cohort Analyzer with two cohorts selected](https://raw.githubusercontent.com/CBIIT/C3DC_Assets/main/Image/UserGuide/Figure15.webp)
 
 **Figure 15:** Two Cohorts Selected
 
@@ -203,7 +203,7 @@ Note that the number in parentheses by the cohort's name in the Venn diagram rep
 
 For users who prefer text searching, the global search bar at the top of each page allows you to enter a query and report all findings in metadata and page text throughout the C3DC application. Search results are categorized as Participant, Studies, Samples, Files, Data Model, or About (Figure 16). Where applicable, you can link from these findings back to the Explore Dashboard or other pages with information relevant to your search.
 
-![C3DC global search results for treatment](src/assets/explore/Figure16.webp)
+![C3DC global search results for treatment](https://raw.githubusercontent.com/CBIIT/C3DC_Assets/main/Image/UserGuide/Figure16.webp)
 
 **Figure 16:** Global Search results
 
