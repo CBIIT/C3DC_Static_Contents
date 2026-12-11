@@ -40,9 +40,6 @@
   - [Creating a CGC Account](#creating-a-cgc-account)
   - [Creating a DRS Manifest from downloaded Study metadata](#creating-a-drs-manifest-from-downloaded-study-metadata)
   - [Downloading files from the CGC](#downloading-files-from-the-cgc)
-    - [1. Download Files Using the CGC Web Interface](#1-download-files-using-the-cgc-web-interface)
-    - [2. Download Files Using Seven Bridges CLI](#2-download-files-using-seven-bridges-cli)
-    - [3. Download Files Using CGC Generated Download Links](#3-download-files-using-cgc-generated-download-links)
   - [Additional Resources on Working with Data at the CGC](#additional-resources-on-working-with-data-at-the-cgc)
 
 ## Introduction and Overview
@@ -337,7 +334,7 @@ To download a study-specific research data distribution file with a CLI client, 
 
 4. Create a Gen3 structured manifest:
 
-   ```code
+   ```json
    [
      {
        “object_id”: “dg.4DFC/{guid_1}”
