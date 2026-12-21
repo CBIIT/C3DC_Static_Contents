@@ -347,29 +347,25 @@ This release includes the addition of 2 new datasets, updates to existing one, a
 This release introduces significant updates to the user interface and underlying data model for enhanced search and analysis capabilities.
 
 - Data Model Enhancements
-  - New properties added to support genetic analysis, data organization, and usability
-
-    `genetic_analysis`:
-
-
+  - New properties added to support genetic analysis, data organization, and usability genetic_analysis:
     - Props:
-      - `genetic_analysis_id`
-      - `gene_symbol`
-      - `transcript`
-      - `age_at_genetic_analysis`
-      - `genomic_source_category`
-      - `reported_significance`
-      - `reported_significance_system`
-      - `hgvs_coding`
-      - `hgvs_protein`
-      - `hgvs_genome`
-      - `allelic_ratio`
-      - `vaf_numeric`
-      - `alteration`
-      - `dna_index_numeric`
-      - `iscn`
-      - `status`
-      - `second_gene_symbol`
+      - genetic_analysis_id
+      - gene_symbol
+      - transcript
+      - age_at_genetic_analysis
+      - genomic_source_category
+      - reported_significance
+      - reported_significance_system
+      - hgvs_coding
+      - hgvs_protein
+      - hgvs_genome
+      - allelic_ratio
+      - vaf_numeric
+      - alteration
+      - dna_index_numeric
+      - iscn
+      - status
+      - second_gene_symbol
   - Updated permissible values to better align with research needs.
 - Cohort Selector Improvements
   - Users can now create and manage up to 20 cohorts (previously 10).
