@@ -2,7 +2,7 @@
 
 ### December 2026 | Release Notes
 
-This combined data and software release introduces new datasets and features to the C3DC application. Major software updates (v2.1.0) include a new Imaging Data table that provides links directly to the Imaging Data Commons and a consolidated Participants table which allows faster and more complete data review. This release also includes additional data (Data Release 11): two new datasets and updates to seven existing datasets.
+This combined data and software release introduces new datasets and features to the **C3DC** application. Major software updates (v2.1.0) include a new **Imaging Data** table that provides links directly to the Imaging Data Commons and a consolidated **Participants** table which allows faster and more complete data review. This release also includes additional data (Data Release 11): two new datasets and updates to seven existing datasets.
 
 ### Data Updates
 
@@ -90,7 +90,7 @@ This release introduces multiple new datasets, as well as updates to existing da
 
 ### September 10, 2026 | Release Notes
 
-This release introduces multiple new datasets and key enhancements to the C3DC application, bringing in functionality from the CCDI Hub Explore Dashboard to create a cohesive user experience. CCDI’s updated Explore Dashboard provides additional filters organized into separate Participant- and File-centric views which provides more granular search capabilities on the updated CCDI Data Model and its latest data. This release also includes a new look and feel for the Cohort Analyzer tool.
+This release introduces multiple new datasets and key enhancements to the **C3DC** application, bringing in functionality from the CCDI Hub Explore Dashboard to create a cohesive user experience. CCDI’s updated Explore Dashboard provides additional filters organized into separate Participant- and File-centric views which provides more granular search capabilities on the updated CCDI Data Model and its latest data. This release also includes a new look and feel for the Cohort Analyzer tool.
 
 ### Data Updates
 
@@ -144,7 +144,7 @@ With this release, we have expanded the ability to search our CCDI datasets by b
 
 ### February 4, 2026 | Release Notes
 
-This release introduces key enhancements to the C3DC application, improving data exploration, cohort management, Cohort Analyzer and updates to data model to better support pediatric cancer research.
+This release introduces key enhancements to the **C3DC** application, improving data exploration, cohort management, Cohort Analyzer and updates to data model to better support pediatric cancer research.
 
 ### Data Updates
 
@@ -170,28 +170,28 @@ This release introduces key enhancements to the C3DC application, improving data
 
 #### Explore Page Enhancements
 
-- Facet Panel Redesign
+- **Facet Panel Redesign**
   - Introduced a new fixed “kick-out” facet panel to reduce vertical scrolling.
   - Selecting a data category opens its facets in a horizontal panel, where individual facets can be expanded or collapsed
-- Table View Improvements
-  - Reorganized table tabs, moving the Genetic Analysis tab closer to the Diagnosis tab.
+- **Table View Improvements**
+  - Reorganized table tabs, moving the **Genetic Analysis** tab closer to the **Diagnosis** tab.
   - Added the ability to customize visible table columns:
     - Users can toggle columns on or off via a checkbox list.
     - Required columns are clearly marked and cannot be disabled.
 
 #### Cohort Selector Enhancements
 
-- Copy Cohort Functionality
+- **Copy Cohort Functionality**
   - Users can now duplicate an existing cohort and modify it by adding or removing participants across studies.
   - Copied cohorts retain the same participants, description, and name, with “(Copy X)”, with X being the duplicate number, appended to cohort name.
   - A maximum of 20 cohorts is enforced:
     - The copy option is disabled when the limit is reached, with an explanatory tooltip.
-- Live CPI Synonym Retrieval
+- **Live CPI Synonym Retrieval**
   - Implemented live API calls to retrieve synonyms directly from CPI, eliminating the need for re-ingestion.
 
 #### Cohort Analyzer Improvements
 
-- Kaplan–Meier Survival Analysis
+- **Kaplan–Meier Survival Analysis**
   - Added Kaplan–Meier survival plots and risk tables to compare survival outcomes across cohorts. Risk tables display the number of participants at risk over time, improving interpretability of survival trends.
   - Supports comparisons based on genomic alterations, treatments, and disease subtypes.
 
@@ -208,7 +208,7 @@ This release introduces key enhancements to the C3DC application, improving data
 
 ### October 22, 2025 | Release Notes
 
-This release introduces key enhancements to the C3DC application, improving data exploration, cohort management, Cohort Analyzer and updates to data model to better support pediatric cancer research.
+This release introduces key enhancements to the **C3DC** application, improving data exploration, cohort management, Cohort Analyzer and updates to data model to better support pediatric cancer research.
 
 ### Data Updates
 
@@ -233,26 +233,26 @@ This release introduces key enhancements to the C3DC application, improving data
 
 #### Explore Page Enhancements
 
-- User Guide Button: A new “Explore the C3DC User Guide” button offers quick access to the manual, including detailed feature explanations, step-by-step instructions, and use cases to help users navigate the system more effectively.
-- Genetic Analysis Facet: A Genetic Analysis category has been added to both the facet and table tabs for easier filtering and exploration.
-- Improved Visualizations
+- **User Guide Button**: A new “Explore the C3DC User Guide” button offers quick access to the manual, including detailed feature explanations, step-by-step instructions, and use cases to help users navigate the system more effectively.
+- **Genetic Analysis Facet**: A Genetic Analysis category has been added to both the facet and table tabs for easier filtering and exploration.
+- **Improved Visualizations**
   - User can now toggle between pie charts and histograms for each visualization.
   - Download individual visualizations as PNG files for reporting and presentations.
 
 #### Cohort Selector Enhancements
 
-- Explore in CCDI Hub: Users can now export cohorts of up to 4,000 participants per cohort to the CCDI Hub with pre-filtered data (previously limited to 600 participants).
-- Updated JSON Output: JSON downloads for Cohort Selector now include CPI synonym values for improved consistency.
+- **Explore in CCDI Hub**: Users can now export cohorts of up to 4,000 participants per cohort to the CCDI Hub with pre-filtered data (previously limited to 600 participants).
+- **Updated JSON Output**: JSON downloads for Cohort Selector now include CPI synonym values for improved consistency.
 
 #### Cohort Analyzer Improvements
 
-- Add Example Cohort: A new button allows users to load an example Venn diagram with sample data from three cohorts to explore the tool’s capabilities.
-- Histogram: The Cohort Analyzer supports comparison of up to three cohorts, displaying their intersections in an interactive Venn diagram, with new corresponding feature to display histograms and data table.
+- **Add Example Cohort**: A new button allows users to load an example Venn diagram with sample data from three cohorts to explore the tool’s capabilities.
+- **Histogram**: The Cohort Analyzer supports comparison of up to three cohorts, displaying their intersections in an interactive Venn diagram, with new corresponding feature to display histograms and data table.
   - Default Visual Summaries: Histograms for Sex at Birth and Race appear by default.
   - Users can include additional histograms for Treatment Type and Treatment Outcome by selecting the checkboxes.
   - User are able to switch histograms view between raw counts and relative frequency.
   - Download buttons are available for users to download both Venn diagram and histograms in PNG format.
-- Updated JSON Output: Cohort Analyzer JSON downloads now also include CPI synonym values.
+- **Updated JSON Output**: Cohort Analyzer JSON downloads now also include CPI synonym values.
 
 | Property | Value |
 | --- | --- |
@@ -267,7 +267,7 @@ This release introduces key enhancements to the C3DC application, improving data
 
 ### June 18, 2025 | Release Notes
 
-This release introduces key enhancements to the C3DC application, improving data exploration, cohort management, and data model transparency to better support pediatric cancer research.
+This release introduces key enhancements to the **C3DC** application, improving data exploration, cohort management, and data model transparency to better support pediatric cancer research.
 
 ### Data Updates
 
@@ -296,7 +296,7 @@ This release introduces key enhancements to the C3DC application, improving data
 #### Cohort Selector Enhancements
 
 - **Create New Cohorts**: Flexible Participant Selection: This new option allows users to include either all participants (up to 4,000 participants) in a filtered view of the C3DC Explore Dashboard or only a selected subset when creating or refining cohorts.
-- Improved View of All Cohorts link out buttons
+- **Improved View of All Cohorts link out buttons**
   - Cohort Analyzer Access: Navigate directly to the Cohort Analyzer from the cohort list.
   - Export to CCDI Hub: Export cohorts (up to 600 participants) that open in the CCDI Hub with pre-filtered data based on selected participants.
 
@@ -322,7 +322,7 @@ The C3DC Data Model can now be interactively browsed within the newly released C
 
 ### March 5, 2025 | Release Notes
 
-The March release brings key enhancements to the C3DC application, including new datasets, updates to existing datasets, and the introduction of the Cohort Analyzer. These updates improve data exploration and enhance the user experience.
+The March release brings key enhancements to the C3DC application, including new datasets, updates to existing datasets, and the introduction of the **Cohort Analyzer**. These updates improve data exploration and enhance the user experience.
 
 ### Data Updates
 
@@ -346,7 +346,7 @@ This release includes the addition of 2 new datasets, updates to existing one, a
 
 This release introduces significant updates to the user interface and underlying data model for enhanced search and analysis capabilities.
 
-- Data Model Enhancements
+- **Data Model Enhancements**
   - New properties added to support genetic analysis, data organization, and usability genetic_analysis:
     - Props:
       - genetic_analysis_id
@@ -367,17 +367,17 @@ This release introduces significant updates to the user interface and underlying
       - status
       - second_gene_symbol
   - Updated permissible values to better align with research needs.
-- Cohort Selector Improvements
-  - Users can now create and manage up to 20 cohorts (previously 10).
-- New Feature: Cohort Analyzer
-  - Compare up to three cohorts using an interactive Venn diagram and data table.
+- **Cohort Selector Improvements**
+  - Users can now create and manage up to **20 cohorts** (previously 10).
+- **New Feature: Cohort Analyzer**
+  - Compare up to **three cohorts** using an interactive **Venn diagram** and data table.
   - Select multiple properties (Participant ID, Diagnosis, Treatment) for comparison.
   - Export results, including the data table and Venn diagram, for further analysis or integration into other platforms.
   - Apply advanced filters (diagnosis, treatment subcategories) for deeper analysis.
 
 ### Support & Inquiries
 
-For additional support or questions, contact the Childhood Cancer Data Initiative at [NCIChildhoodCancerDataInitiative@mail.nih.gov](mailto:NCIChildhoodCancerDataInitiative@mail.nih.gov).
+For additional support or questions, contact the **Childhood Cancer Data Initiative** at [NCIChildhoodCancerDataInitiative@mail.nih.gov](mailto:NCIChildhoodCancerDataInitiative@mail.nih.gov).
 
 | Property | Value |
 | --- | --- |
@@ -392,7 +392,7 @@ For additional support or questions, contact the Childhood Cancer Data Initiativ
 
 ### November 7, 2024 | Release Notes
 
-The November release introduces several enhancements to the C3DC application, including the addition of new datasets, updates to existing datasets, and the introduction of a key new feature called the Cohort Selector. These updates are designed to optimize data exploration, enhance user experience.
+The November release introduces several enhancements to the C3DC application, including the addition of new datasets, updates to existing datasets, and the introduction of a key new feature called the **Cohort Selector**. These updates are designed to optimize data exploration, enhance user experience.
 
 ### Data Updates
 
@@ -414,13 +414,13 @@ This release includes updates to 3 existing datasets and the addition of 3 new o
 
 This release introduces significant updates to the user interface and underlying data model for enhanced search and analysis capabilities.
 
-- Facet Search Reorganization: The Ethnicity widget has been removed. A new Treatment Type widget allowing users to filter participants based on treatment data.
-- New Nodes Added: Additional nodes for treatment, treatment response, and survival have been integrated into the C3DC Harmonized Data Model, enabling more refined search and analysis. These nodes come with updated permissible values to support research needs.
-- Cohort Selector (New Key Feature): The new Cohort Selector feature enables users to create and manage up to 10 cohorts. This feature offers flexibility to researchers, allowing them to create cohort groups according to their specific requirements. Users can do the following:
-  - Create New Cohort: Select participant IDs from the facet search and create a new cohort. Users can name and describe the cohort for easy reference.
-  - Add to Existing Cohort: Add participants to existing cohorts or remove them. Entire cohorts can also be deleted as needed.
-  - View All Cohorts: View a list of all created cohorts, making it easier to manage and analyze groups.
-- New Feature: Announcements Page: The Announcements Page is a new addition to the application. Located under the "About" section, this page highlights new datasets, version updates, and relevant news. Content on this page is searchable via a global search function, ensuring users can quickly find updates and release information.
+- **Facet Search Reorganization**: The **Ethnicity** widget has been removed. A new **Treatment Type** widget allowing users to filter participants based on treatment data.
+- **New Nodes Added**: Additional nodes for **treatment**, **treatment response**, and **survival** have been integrated into the **C3DC Harmonized Data Model**, enabling more refined search and analysis. These nodes come with updated permissible values to support research needs.
+- **Cohort Selector (New Key Feature):** The new **Cohort Selector** feature enables users to create and manage up to **10 cohorts**. This feature offers flexibility to researchers, allowing them to create cohort groups according to their specific requirements. Users can do the following:
+  - **Create New Cohort**: Select participant IDs from the facet search and create a new cohort. Users can name and describe the cohort for easy reference.
+  - **Add to Existing Cohort**: Add participants to existing cohorts or remove them. Entire cohorts can also be deleted as needed.
+  - **View All Cohorts**: View a list of all created cohorts, making it easier to manage and analyze groups.
+- **New Feature: Announcements Page:** The **Announcements Page** is a new addition to the application. Located under the "About" section, this page highlights new datasets, version updates, and relevant news. Content on this page is searchable via a **global search function**, ensuring users can quickly find updates and release information.
 
 ### Additional Support and Inquiries
 
@@ -489,14 +489,14 @@ Enables investigation of datasets and participant properties using faceted searc
 
 Users can explore the available study data sets and display counts of participants and diagnoses. By clicking on the dbGaP accession, users can access a more comprehensive study description. Each study includes the following components:
 
-- Hyperlink: dbGaP accession taking the user to a Studies Detail page
+- **Hyperlink**: dbGaP accession taking the user to a Studies Detail page
 
 #### Studies Detail Page (New)
 
 where users can find high-level information about:
 
-- Description: Contains the study abstract and outlined objectives.
-- Statistics Count:
+- **Description**: Contains the study abstract and outlined objectives.
+- **Statistics Count**:
   - Participants
   - Survival Records
   - Diagnoses
